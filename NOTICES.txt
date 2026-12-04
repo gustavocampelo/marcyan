@@ -1,0 +1,21 @@
+MARCYAN — Créditos e licenças de dependências
+
+As licenças completas acompanham os pacotes e suas distribuições oficiais.
+
+Phaser 3 — MIT
+TypeScript — Apache-2.0
+Vite — MIT
+vite-plugin-pwa — MIT
+Workbox — MIT
+Vitest — MIT
+Playwright — Apache-2.0
+Sharp — Apache-2.0
+Prettier — MIT
+
+Pixelify Sans — SIL Open Font License 1.1.
+Licença completa: public/fonts/OFL.txt.
+Arquivos distribuídos pelo pacote @fontsource/pixelify-sans.
+
+Sprites e retratos em assets-originals/ mantêm os direitos de seus respectivos
+titulares. Este repositório não atribui uma nova licença a esses arquivos.
+Música e efeitos sonoros são produzidos por síntese, sem gravações externas.

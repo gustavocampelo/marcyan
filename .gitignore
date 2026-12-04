@@ -4,3 +4,14 @@ test-results/
 playwright-report/
 *.log
 .DS_Store
+
+# Local documentation and development notes
+*.md
+!/README.md
+/.local/
+/.agents/
+/.codex/
+/prompts/
+/instructions/
+/scripts/record-demo.mjs
+/assets-originals/inspection.json
